@@ -1,87 +1,87 @@
 {
-  "week_date": "12/6/2026",
-  "updated_at": "15 December 2026",
-  "sessions": "5,452",
-  "sessions_delta": -31.1,
-  "new_users": "4,075",
-  "new_users_delta": -32.0,
-  "apps": "178",
-  "apps_delta": -9.6,
-  "icp": "31",
-  "icp_delta": 3.3,
-  "completion": "87.6%",
-  "completion_delta": 3.3,
-  "members": "40",
-  "members_delta": -2.4,
+  "week_date": "12/13/2026",
+  "updated_at": "21 December 2026",
+  "sessions": "6,139",
+  "sessions_delta": 12.6,
+  "new_users": "4,547",
+  "new_users_delta": 11.6,
+  "apps": "201",
+  "apps_delta": 16.9,
+  "icp": "39",
+  "icp_delta": 34.5,
+  "completion": "83.6%",
+  "completion_delta": -6.1,
+  "members": "50",
+  "members_delta": 25.0,
   "waitlist": "0",
   "waitlist_delta": null,
   "conversion": "3.3%",
-  "conversion_delta": 26.9,
+  "conversion_delta": 0.0,
   "traffic": [
     {
       "channel": "Direct",
-      "sessions": "3,082",
-      "wow": -26.4
-    },
-    {
-      "channel": "Organic Search",
-      "sessions": "905",
-      "wow": 5.0
+      "sessions": "2,752",
+      "wow": -10.7
     },
     {
       "channel": "Email",
-      "sessions": "481",
-      "wow": -51.9
+      "sessions": "1,246",
+      "wow": 159.0
+    },
+    {
+      "channel": "Organic Search",
+      "sessions": "931",
+      "wow": 2.9
     },
     {
       "channel": "Unassigned",
-      "sessions": "437",
-      "wow": -34.9
+      "sessions": "426",
+      "wow": -2.5
     },
     {
       "channel": "Organic Social",
-      "sessions": "193",
-      "wow": -63.6
+      "sessions": "180",
+      "wow": -6.7
     },
     {
       "channel": "Referral",
-      "sessions": "132",
-      "wow": 14.8
+      "sessions": "160",
+      "wow": 21.2
     },
     {
       "channel": "AI Assistant",
-      "sessions": "110",
-      "wow": -9.8
+      "sessions": "129",
+      "wow": 17.3
     },
     {
       "channel": "Display",
-      "sessions": "42",
-      "wow": -12.5
-    },
-    {
-      "channel": "Paid Social",
-      "sessions": "39",
-      "wow": 5.4
+      "sessions": "53",
+      "wow": 26.2
     },
     {
       "channel": "Paid Search",
-      "sessions": "28",
-      "wow": -49.1
+      "sessions": "43",
+      "wow": 53.6
+    },
+    {
+      "channel": "Paid Social",
+      "sessions": "37",
+      "wow": -5.1
     },
     {
       "channel": "Paid Other",
-      "sessions": "27",
-      "wow": -37.2
+      "sessions": "29",
+      "wow": 7.4
     },
     {
       "channel": "Cross-network",
-      "sessions": "4",
-      "wow": -55.6
+      "sessions": "5",
+      "wow": 25.0
     },
     {
       "channel": "Organic Video",
-      "sessions": "0",
-      "wow": -100.0
+      "sessions": "5",
+      "wow": null
     }
   ],
   "pages": [
